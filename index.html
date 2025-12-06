@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Web Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Web Game</h1>
+        <p class="site-description">Discover and play exciting online games anytime, anywhere! Join the fun and compete with players worldwide.</p>
+    </header>
+
+    <!-- قسم وصف الموقع -->
+    <section class="about">
+        <div class="about-container">
+            <h2>About Web Game</h2>
+            <p>Web Game offers a wide variety of fun and exciting online games that you can play anytime, anywhere. Whether you enjoy strategy, puzzles, or action, we've got something for everyone!</p>
+            <ul class="features-list">
+                <li>🎮 A huge collection of games</li>
+                <li>⚡ Fast and smooth gameplay</li>
+                <li>🌐 Play anywhere, on any device</li>
+                <li>🏆 Compete with players worldwide</li>
+            </ul>
+        </div>
+    </section>
+
+    <main>
+        <!-- قسم تسجيل الدخول وإنشاء الحساب -->
+        <section class="auth-section">
+            <div class="auth-container">
+                <div class="form-toggle">
+                    <button id="loginBtn" class="active">Login</button>
+                    <button id="signupBtn">Sign Up</button>
+                </div>
+
+                <!-- نموذج تسجيل الدخول -->
+                <form id="loginForm" class="auth-form active">
+                    <input type="email" placeholder="Email" required class="email">
+                    <input type="password" placeholder="Password" required class="password">
+                    <button type="submit">Login</button>
+                    <p class="message"></p>
+                </form>
+
+                <!-- نموذج إنشاء الحساب -->
+                <form id="signupForm" class="auth-form">
+                    <input type="text" placeholder="Username" required class="username">
+                    <input type="email" placeholder="Email" required class="email">
+                    <input type="password" placeholder="Password" required class="password">
+                    <label>
+                        <input type="checkbox" required> I agree to the Terms & Conditions
+                    </label>
+                    <button type="submit">Sign Up</button>
+                    <p class="message"></p>
+                </form>
+            </div>
+        </section>
+
+        <!-- قسم الألعاب -->
+        <section class="games">
+            <h2>Our Games</h2>
+            <div class="game-list">
+                <div class="game-card">Game 1</div>
+                <div class="game-card">Game 2</div>
+                <div class="game-card">Game 3</div>
+                <div class="game-card">Game 4</div>
+                <div class="game-card">Game 5</div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Web Game. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

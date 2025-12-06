@@ -1,0 +1,215 @@
+/* إعدادات أساسية */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: white;
+    text-align: center;
+    transition: background 1s ease;
+}
+
+header {
+    padding: 50px 20px;
+}
+
+header h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    color: #ffdd59;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+}
+
+header p, .site-description {
+    font-size: 1.2rem;
+    color: #ffffff;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+    margin-top: 10px;
+}
+
+/* قسم About */
+.about {
+    margin: 50px auto;
+    padding: 40px 20px;
+    max-width: 1000px;
+    background: linear-gradient(135deg, #ffecd2, #fcb69f);
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+    color: #333;
+    text-align: left;
+}
+
+.about h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #ff6f61;
+}
+
+.about p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.about .features-list {
+    list-style: none;
+    padding: 0;
+}
+
+.about .features-list li {
+    font-size: 1rem;
+    margin: 10px 0;
+    padding-left: 25px;
+    position: relative;
+}
+
+.about .features-list li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    color: #ff6f61;
+}
+
+/* قسم تسجيل الدخول وإنشاء الحساب */
+.auth-section {
+    margin: 40px auto;
+    max-width: 400px;
+    padding: 20px;
+}
+
+.auth-container {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+    transition: background 1s ease;
+}
+
+.form-toggle {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.form-toggle button {
+    flex: 1;
+    padding: 12px;
+    cursor: pointer;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    border: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+    margin: 0 5px;
+    transition: background 0.5s, transform 0.3s;
+}
+
+.form-toggle button.active,
+.form-toggle button:hover {
+    background: linear-gradient(135deg, #43e97b, #38f9d7);
+    transform: scale(1.05);
+}
+
+.auth-form {
+    display: none;
+    flex-direction: column;
+}
+
+.auth-form.active {
+    display: flex;
+}
+
+.auth-form input[type="text"],
+.auth-form input[type="email"],
+.auth-form input[type="password"] {
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: none;
+}
+
+.auth-form label {
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    margin: 10px 0;
+}
+
+.auth-form button {
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #43e97b, #38f9d7);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.5s, transform 0.3s;
+}
+
+.auth-form button:hover {
+    background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+    transform: scale(1.05);
+}
+
+.auth-form .message {
+    margin-top: 10px;
+    font-size: 0.9rem;
+}
+
+/* قسم الألعاب */
+.games {
+    margin: 40px auto;
+    max-width: 1200px;
+    padding: 0 20px;
+}
+
+.game-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.game-card {
+    padding: 40px 60px;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+    font-size: 1.2rem;
+    transition: transform 0.3s, box-shadow 0.3s, background 0.5s;
+    cursor: pointer;
+    flex: 1 1 250px;
+    max-width: 300px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.game-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+    background: linear-gradient(135deg, #f6d365, #fda085);
+}
+
+/* الفوتر */
+footer {
+    margin-top: 50px;
+    padding: 20px;
+    font-size: 0.9rem;
+    background: rgba(0, 0, 0, 0.3);
+}
+
+/* تصميم متجاوب */
+@media (max-width: 768px) {
+    header h1 { font-size: 2.2rem; }
+    header p { font-size: 1rem; }
+    .game-card { padding: 30px 20px; font-size: 1rem; max-width: 90%; }
+    .auth-container { padding: 20px; }
+    .about h2 { font-size: 1.8rem; }
+}
+
+@media (max-width: 480px) {
+    header h1 { font-size: 1.8rem; }
+    header p { font-size: 0.9rem; }
+    .game-card { padding: 20px 15px; font-size: 0.9rem; }
+    .games { padding: 0 10px; }
+    .about p { font-size: 1rem; }
+}
